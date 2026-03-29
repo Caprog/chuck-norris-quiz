@@ -1,3 +1,5 @@
+import { UI_TEXT } from "../../shared/translations.js"
+
 export class Player {
     constructor({ name, width, stairs, y, isYou }){     
         this.name = name 
@@ -9,7 +11,7 @@ export class Player {
         this.el.innerHTML = `
             ${isYou ? `
                 <div class="you-marker">
-                    <div class="you-label">YOU</div>
+                    <div class="you-label">${UI_TEXT.YOU_LABEL}</div>
                     <div class="pointer-arrow"></div>
                 </div>
                 

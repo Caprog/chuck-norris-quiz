@@ -2,6 +2,7 @@ import { WS_URL } from "../shared/contants.shared.js"
 import { Player } from "./src/player.entity.js"
 import { Countdown } from "./src/countdown.entity.js"
 import { PHASES } from "../shared/trivia.types.js"
+import { UI_TEXT } from "../shared/translations.js"
 
 const modalQuizEl = document.getElementById('modal-quiz')
 const questionNumberEl = document.getElementById('question_number')
@@ -69,32 +70,32 @@ const setup = () => {
           messageEl.classList.add('hidden')
 
           if(state?.game?.phase === PHASES.LOBBY) {
-            messageEl.textContent = `Prépare-toi pour une nouvelle manche de questions`
+            messageEl.textContent = UI_TEXT.LOBBY_MESSAGE
             messageEl.classList.remove('hidden')
           }
 
           if(state?.game?.phase === PHASES.GAME_START) {
-            messageEl.textContent = `La partie commence`
+            messageEl.textContent = UI_TEXT.GAME_START_MESSAGE
             messageEl.classList.remove('hidden')
           }
 
           if(state?.game?.phase === PHASES.PREPARE_TO_QUESTION) {
-            messageEl.textContent = `Prépare-toi pour la question ${state?.game?.questionNumber + 1}`
+            messageEl.textContent = UI_TEXT.PREPARE_QUESTION_MESSAGE(state?.game?.questionNumber + 1)
             messageEl.classList.remove('hidden')
           }
 
           if(state?.game?.phase === PHASES.FEEDBACK) {
-            messageEl.textContent = `Calcul des scores...`
+            messageEl.textContent = UI_TEXT.FEEDBACK_MESSAGE
             messageEl.classList.remove('hidden')
           }
 
           if(state?.game?.phase === PHASES.SCORE) {
-            messageEl.textContent = `Score mise à jour`
+            messageEl.textContent = UI_TEXT.SCORE_UPDATE_MESSAGE
             messageEl.classList.remove('hidden')
           }
 
           if(state?.game?.phase === PHASES.GAME_OVER) {
-            messageEl.textContent = `Fin de la partie`
+            messageEl.textContent = UI_TEXT.GAME_OVER_MESSAGE
             messageEl.classList.remove('hidden')
           }
           
@@ -103,8 +104,8 @@ const setup = () => {
           
           you.handle(data?.payload)
 
-          scoreEl.textContent = `${state?.me?.score} pts`
-          playersCountEl.textContent = `${state?.players_count} players`
+          scoreEl.textContent = UI_TEXT.SCORE_LABEL(state?.me?.score)
+          playersCountEl.textContent = UI_TEXT.PLAYERS_COUNT_LABEL(state?.players_count)
           
           if(state?.game?.phase === PHASES.LOBBY) {
             
@@ -183,12 +184,12 @@ const setup = () => {
             return acc
           }, {})
           topXEl.innerHTML = `
-            <h2>Top</h2>
+            <h2>${UI_TEXT.TOP_TITLE}</h2>
             <hr style="margin: 10px 0; border-color: black;">
             ${Object.entries(pointsPlayers).reverse().map(([score, names]) => {
             return `
-              <p>${score} pts</p>
-              ${names.slice(0, 3).map(name => `<p> &nbsp; - ${name}</p>`).join('')} ${names.length > 3 ? `<p> &nbsp; - ${names.length - 3} others</p>` : ''}
+              <p>${UI_TEXT.SCORE_LABEL(score)}</p>
+              ${names.slice(0, 3).map(name => `<p> &nbsp; - ${name}</p>`).join('')} ${names.length > 3 ? `<p> &nbsp; - ${UI_TEXT.OTHERS_LABEL(names.length - 3)}</p>` : ''}
               <br>
               <hr>
             `

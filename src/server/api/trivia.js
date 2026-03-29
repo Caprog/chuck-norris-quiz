@@ -1,5 +1,5 @@
 import { enter_feedback, enter_game_start, enter_question, enter_score, handle_question, view_question_data } from "./trivia.handler.js"
-import { DAVID_MEKERSA_LEGACY_NAMES_AND_OTHER_STUFF, FLOW, PHASES, SUFFIXES } from "../../shared/trivia.types.js"
+import { NAMES, FLOW, PHASES, SUFFIXES } from "../../shared/trivia.types.js"
 import { getNotRepeatName } from "./utils.js"
 
 const { LOBBY, GAME_START, QUESTION, FEEDBACK, SCORE, GAME_OVER, PREPARE_TO_QUESTION } = PHASES
@@ -131,7 +131,7 @@ export class Trivia {
 
         this.players[playerId] = { 
             id: playerId,
-            name: getNotRepeatName(DAVID_MEKERSA_LEGACY_NAMES_AND_OTHER_STUFF, SUFFIXES, this.players), 
+            name: getNotRepeatName(NAMES, SUFFIXES, this.players), 
             score: 0
         }
 

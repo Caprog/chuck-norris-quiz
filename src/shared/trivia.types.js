@@ -25,20 +25,12 @@ export const EMOJIS = [
     '🦇', '🐺', '🐗', '🐴', '🦄', '🐝', '🐛'
 ]
 
-export const DAVID_MEKERSA_LEGACY_NAMES_AND_OTHER_STUFF = [
-  'SorsToiLesDoigts', 'CestPasMagique', 'OnEstDesArtisans', 'PasDeGourous', 'UnJeuParSemaine',
-  'ObjetBrillant', 'PasSorcier', 'DroitAuBut', 'ApprendreEnFaisant', 'LeCodeCestDuTexte',
-  'FiniTonJeu', 'FaisTesOutils', 'LaRecetteDuCode', 'CodeAvecLesMains', 'PetitAPetit',
-  'RegardeLaDoc', 'CestQuoiLidee', 'OnLacheRien', 'PlaisirAvantTout', 'RienQueDuCode',
-  'DebugH24', 'GameLoopMaster', 'PrototypeRapide', 'MinimalistePur', 'EspritGameCodeur',
-  'CodeurVrai', 'PassionPixels', 'LogiqueImplacable', 'SimpleEtCarré', 'HackTonJeu',
-  // others
-  'ChefDeProjet', 'LeBoss', 'LeMecQui SaitTout', 'KISS_Master', 'LeGeek',
-  'RickDangerous_Fan', 'Barbarian_Warrior', 'FruityFrank_Vibe', 'TargetRenegade_X', 
-  'Gryzor_Survivor', 'Saboteur_Ninja', 'Cauldron_Witch', 'KnightLore_3D', 'Sorcery_Quest', 
-  'LodeRunner_Clone', 'CPC464_Cassette', 'GT64_GreenScreen', 'CompetitionPro_Red', 
-  'LoadingBeep_Hero', 'Amiga500_Power', 'Casualbox_Dev', 'LuaWizard_GC', 'Pico8_Master', 
-  'UnJeuParSemaine', 'AOZ_Enjoyer'
+// animals names
+export const NAMES = [
+    'Dog', 'Cat', 'Mouse', 'Hamster', 'Rabbit', 'Fox', 'Bear', 'Panda',
+    'Koala', 'Tiger', 'Lion', 'Cow', 'Pig', 'Frog', 'Monkey', 'Chicken',
+    'Penguin', 'Bird', 'Chick', 'Hatchling', 'Duckling', 'Eagle', 'Owl',
+    'Bat', 'Wolf', 'Boar', 'Horse', 'Unicorn', 'Bee', 'Caterpillar'
 ]
 
 export const SUFFIXES = [
