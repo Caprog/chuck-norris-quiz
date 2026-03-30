@@ -1,6 +1,5 @@
 import { enter_feedback, enter_game_start, enter_question, enter_score, handle_question, view_question_data } from "./trivia.handler.js"
-import { NAMES, FLOW, PHASES, SUFFIXES } from "../../shared/trivia.types.js"
-import { getNotRepeatName } from "./utils.js"
+import { FLOW, PHASES } from "../../shared/trivia.types.js"
 
 const { LOBBY, GAME_START, QUESTION, FEEDBACK, SCORE, GAME_OVER, PREPARE_TO_QUESTION } = PHASES
 
@@ -63,7 +62,6 @@ export class Trivia {
                 enters[this.state]?.(this)
                 this.sync()
             }
-
 
             setTimeout(() => checkState(), this.timeToNextState)
         }
@@ -131,7 +129,7 @@ export class Trivia {
 
         this.players[playerId] = { 
             id: playerId,
-            name: getNotRepeatName(NAMES, SUFFIXES, this.players), 
+            name: this.config?.getNotRepeatName?.(this.players), 
             score: 0
         }
 

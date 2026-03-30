@@ -1,6 +1,7 @@
 import { WebSocketServer } from 'ws'
 import { WS_URL, SOCKET_EVENTS } from '../../shared/contants.shared.js'
 import { Trivia } from './trivia.js'
+import { TRIVIA_DATA } from '../data/index.js'
 
 const { CONNECTION, MESSAGE, CLOSE, LISTENING } = SOCKET_EVENTS
 const sessions = new Map()
@@ -10,7 +11,10 @@ const emit = ({ id, type, payload }) =>  {
     sessions.get(id)?.emit?.({ type, payload })
 }
 
-const game = new Trivia({ questionsCount: 10 }, { emit })
+const game = new Trivia({ 
+    ...TRIVIA_DATA['chuck-norris'], 
+    questionsCount: 10 
+}, { emit })
 
 export const initWebSocketServer = (server) => {
   

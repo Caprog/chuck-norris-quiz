@@ -853,3 +853,29 @@ export const QUESTIONS = [
     ]
   }
 ]
+
+export const NAMES = [
+    'Ranger', 'Walker', 'Cordell', 'Delta', 'Beard', 'Fist', 'Foot', 'Kick',
+    'Roundhouse', 'Cobra', 'Grenade', 'Cactus', 'Star', 'Stove', 'Cordless', 'Alien',
+    'Dinosaur', 'Sun', 'Infinity', 'Time', 'Death', 'Bruce', 'Carlos', 'Legend',
+    'Action', 'Karate', 'Chopper', 'Fuego', 'Texas', 'Patriot'
+]
+
+export const SUFFIXES = [
+    'Twice', 
+    'Cures', 
+    'Decides',  
+    'Waits', 
+    'Starer', 
+    'Steel', 
+    'Absolute', 
+    'Lethal', 
+    'Survivor', 
+    'Master', 
+    'Pro', 
+    'Ninja', 
+    'Enjoyer', 
+    'Power', 
+    'Infinite', 
+    'Iron'
+]

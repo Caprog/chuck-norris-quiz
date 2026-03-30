@@ -1,11 +1,9 @@
-import { QUESTIONS } from "./trivia.data.js"
-
-const getRandomQuestions = (count = 3) => {
-  return shuffle(QUESTIONS)
+const getRandomQuestions = (questions, count = 3) => {
+  return shuffle(questions ?? [])
     .slice(0, count)
     .map(({ question, options }) => ({
       question,
-      options: shuffle(options)
+      options: shuffle(options ?? [])
     }))
 }
 
@@ -16,7 +14,7 @@ const shuffle = (array) => {
 export const enter_game_start = (game) => {
     game.data = {
         questionIndex: -1,
-        questions: getRandomQuestions(game.config.questionsCount)
+        questions: getRandomQuestions(game?.config?.questions, game?.config?.questionsCount)
     }
 
     Object.values(game.players).forEach(player => {
@@ -28,7 +26,7 @@ export const enter_game_start = (game) => {
 export const enter_question = ({ data, config, players }) => {
     if(data.questionIndex === -1 || 
         data.questionIndex + 1 === config.questionsCount) {
-        data.questions = getRandomQuestions(config.questionsCount)
+        data.questions = getRandomQuestions(config?.questions, config?.questionsCount)
     }
 
     data.questionIndex++

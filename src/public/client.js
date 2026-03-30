@@ -3,7 +3,7 @@ import { Player } from "./src/player.entity.js"
 import { Countdown } from "./src/countdown.entity.js"
 import { PHASES } from "../shared/trivia.types.js"
 import { UI_TEXT } from "../shared/translations.js"
-import { SFX } from "./src/sfx.constants.js"
+import { SFX } from "../server/data/chuck-norris/sfx.constants.js"
 import { play, preloadAll } from "./src/audio.js"
 
 const modalQuizEl = document.getElementById('modal-quiz')
