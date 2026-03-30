@@ -17,37 +17,29 @@ export const FLOW = [
     PHASES.SCORE,
     PHASES.GAME_OVER
 ]
-
-export const EMOJIS = [
-    '🐶', '🐱', '🐭', '🐹', '🐰', '🦊', '🐻', '🐼',
-    '🐨', '🐯', '🦁', '🐮', '🐷', '🐸', '🐵', '🐔',
-    '🐧', '🐦', '🐤', '🐣', '🐥', '🦆', '🦅', '🦉',
-    '🦇', '🐺', '🐗', '🐴', '🦄', '🐝', '🐛'
-]
-
-// animals names
+// Nombres inspirados en Chuck Norris, sus roles y "facts"
 export const NAMES = [
-    'Dog', 'Cat', 'Mouse', 'Hamster', 'Rabbit', 'Fox', 'Bear', 'Panda',
-    'Koala', 'Tiger', 'Lion', 'Cow', 'Pig', 'Frog', 'Monkey', 'Chicken',
-    'Penguin', 'Bird', 'Chick', 'Hatchling', 'Duckling', 'Eagle', 'Owl',
-    'Bat', 'Wolf', 'Boar', 'Horse', 'Unicorn', 'Bee', 'Caterpillar'
+    'Ranger', 'Walker', 'Cordell', 'Delta', 'Beard', 'Fist', 'Foot', 'Kick',
+    'Roundhouse', 'Cobra', 'Grenade', 'Cactus', 'Star', 'Stove', 'Cordless', 'Alien',
+    'Dinosaur', 'Sun', 'Infinity', 'Time', 'Death', 'Bruce', 'Carlos', 'Legend',
+    'Action', 'Karate', 'Chopper', 'Fuego', 'Texas', 'Patriot'
 ]
 
 export const SUFFIXES = [
-    'Fan',
-    'Pro',
-    'Master',
-    'X',
-    'Vibe',
-    'Survivor',
-    'Ninja',
-    'Witch',
-    'Hero',
-    'Power',
-    'Dev',
-    'Cassette',
-    'GreenScreen',
-    'Red',
-    'Enjoyer',
-    'Yellow'
+    'Twice', 
+    'Cures', 
+    'Decides',  
+    'Waits', 
+    'Starer', 
+    'Steel', 
+    'Absolute', 
+    'Lethal', 
+    'Survivor', 
+    'Master', 
+    'Pro', 
+    'Ninja', 
+    'Enjoyer', 
+    'Power', 
+    'Infinite', 
+    'Iron'
 ]

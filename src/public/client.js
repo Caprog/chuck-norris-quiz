@@ -3,6 +3,8 @@ import { Player } from "./src/player.entity.js"
 import { Countdown } from "./src/countdown.entity.js"
 import { PHASES } from "../shared/trivia.types.js"
 import { UI_TEXT } from "../shared/translations.js"
+import { SFX } from "./src/sfx.constants.js"
+import { play, preloadAll } from "./src/audio.js"
 
 const modalQuizEl = document.getElementById('modal-quiz')
 const questionNumberEl = document.getElementById('question_number')
@@ -45,6 +47,7 @@ export const connect = (url, handlers) => {
 }
 
 const setup = () => {
+  preloadAll(SFX)
   const start = () => {
     const ws = connect(WS_URL, 
       {
@@ -138,6 +141,7 @@ const setup = () => {
             buttons.forEach(btn => {
                 btn.addEventListener('click', () => {
                     if (lastResponse === btn.dataset.value) return
+                    play(SFX.punch)
                     buttons.forEach(b => b.classList.remove('selected'))
                     btn.classList.add('selected')
                     lastResponse = btn.dataset.value
